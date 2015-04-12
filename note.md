@@ -1,4 +1,4 @@
 Для реализации массовой копии объекта воспользоваться наработками из Model.pm:
-sub duplicate_objects_grid 
-sub duplicate_objects 
-sub arrange_objects 
+sub duplicate_objects_grid <br>
+sub duplicate_objects <br>
+sub arrange_objects <br>
